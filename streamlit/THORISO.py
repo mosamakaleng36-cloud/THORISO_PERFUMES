@@ -24,11 +24,29 @@ st.markdown("<div style='height:40px;'></div>", unsafe_allow_html=True)
 col1, col2, col3 = st.columns(3)
 
 with col1:
-    st.markdown("<h1 style='font-size:20px; text-align:left; font-family:Montserrat; font-weight:500;'>About Us</h1>",
-                unsafe_allow_html=True)
+
+    st.markdown(
+        "<style>.stButton>button{background-color:none;border:none;color:black;font-size:15px;font-weight:500;text-align:left;font-family:Montserrat;}.stButton>button:hover{background-color:none;color:black}</style>", unsafe_allow_html=True)
+
+    if "show_about" not in st.session_state:
+        st.session_state.show_about = False
+
+    # Button
+    if st.button("About Us"):
+        st.session_state.show_about = not st.session_state.show_about
+
+    # Show contacts when open
+    if st.session_state.show_about:
+        st.markdown("<p style='color:#000000; font-size:10px; font-weight:500; text-align:center;padding:0px 20px; margin-top:-20px'>Founder Thoriso Makaleng...</p>", unsafe_allow_html=True)
+
+    # if st.button("About Us"):
+      #  st.write("Founder Thoriso Makaleng...")
+
+   # st.markdown("<h1 style='font-size:10px; text-align:left; font-family:Montserrat; font-weight:500;'>About Us</h1>",
+   #            unsafe_allow_html=True)
 
 with col2:
-    st.markdown("<h1 style='color:#36454F; font-size:20px; font-family:Montserrat; text-align:center; font-weight:500;'>Client Services</h1>", unsafe_allow_html=True)
+    # st.markdown("<h1 style='color:#36454F; font-size:15px; font-family:Montserrat; text-align:center; font-weight:500;'>Client Services</h1>", unsafe_allow_html=True)
 
     st.markdown(
         "<style>.stButton>button{background-color:none;border:none;color:#A9A9A9;font-size:15px;font-weight:500; padding:10px 55px;margin-top:-55px; text-align:center}.stButton>button:hover{background-color:#F5F5F5;color:black}</style>", unsafe_allow_html=True)
@@ -46,5 +64,23 @@ with col2:
 
 
 with col3:
-    st.markdown("<h1 style='font-size:20px; text-align:right;font-family:Montserrat; font-weight:500'>Address</h1>",
-                unsafe_allow_html=True)
+
+    st.markdown(
+        "<style>.stButton>button{background-color:none;border:none;color:black;font-size:15px;font-weight:500;text-align:left;font-family:Montserrat;}.stButton>button:hover{background-color:none;color:black}</style>", unsafe_allow_html=True)
+
+    if "show_address" not in st.session_state:
+        st.session_state.show_address = False
+
+    # Button
+    if st.button("Address"):
+        st.session_state.show_address = not st.session_state.show_address
+
+    # Show contacts when open
+    if st.session_state.show_address:
+        st.markdown("<p style='color:#000000; font-size:10px; font-weight:500; text-align:center;padding:0px 20px; margin-top:-20px'>10425 Tshepong Street,<br> Kudube Unit 10,<br> Temba 0407, South Africa</p>", unsafe_allow_html=True)
+
+    # if st.button("Address"):
+      #  st.write("10425 Tshepong Street, Kudube Unit 10, Temba, 0407, South Africa")
+
+    # st.markdown("<h1 style='font-size:15px; text-align:right;font-family:Montserrat; font-weight:500'>Address</h1>",
+      #          unsafe_allow_html=True)
