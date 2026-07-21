@@ -37,8 +37,8 @@ with col1:
 
     # Show contacts when open
     if st.session_state.show_about:
-        st.markdown("<p style='color:#000000; font-size:10px; font-weight:500; text-align:center;padding:0px 20px; margin-top:-20px'>Founder Thoriso Makaleng...</p>", unsafe_allow_html=True)
-
+        st.markdown(
+            "<p style='color:#000000; font-size:10px; font-weight:500; text-align:left;'>Founder Thoriso Makaleng...</p>", unsafe_allow_html=True)
 
 with col2:
 
@@ -54,7 +54,7 @@ with col2:
 
     # Show contacts when open
     if st.session_state.show_contacts:
-        st.markdown("<p style='color:#000000; font-size:10px; font-weight:500; text-align:center;padding:0px 20px; margin-top:-20px'>📞 Call: +27 67 803 7907<br>💬 WhatsApp: +27 68 111 8347<br>✉️ Email: thorisomakaleng65@gmail.com</p>", unsafe_allow_html=True)
+        st.markdown("<p style='color:#000000; font-size:10px; font-weight:500; text-align:left;'>📞 Call: +27 67 803 7907<br>💬 WhatsApp: +27 68 111 8347<br>✉️ Email: thorisomakaleng65@gmail.com</p>", unsafe_allow_html=True)
 
 
 with col3:
@@ -71,4 +71,4 @@ with col3:
 
     # Show contacts when open
     if st.session_state.show_address:
-        st.markdown("<p style='color:#000000; font-size:10px; font-weight:500; text-align:center;padding:0px 20px; margin-top:-20px'>10425 Tshepong Street,<br> Kudube Unit 10,<br> Temba 0407, South Africa</p>", unsafe_allow_html=True)
+        st.markdown("<p style='color:#000000; font-size:10px; font-weight:500; text-align:left;'>10425 Tshepong Street,<br> Kudube Unit 10,<br> Temba 0407, South Africa</p>", unsafe_allow_html=True)
