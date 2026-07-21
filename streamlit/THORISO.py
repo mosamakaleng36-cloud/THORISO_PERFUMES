@@ -1,4 +1,5 @@
 import streamlit as st
+from streamlit_autorefresh import st_autorefresh
 
 # white - #FFFFFF
 # black - #000000
@@ -16,8 +17,30 @@ st.markdown("<h1 style='color:#FFD700; font-size:30px; font-family:Poppins; text
 
 st.markdown("<div style='height:20px;'></div>", unsafe_allow_html=True)
 
-st.image("streamlit/images/Perfume.png",
-         caption="Luxury Fragrances",  use_container_width=True)
+st.set_page_config(layout="wide")
+
+# Refresh every 3 seconds
+count = st_autorefresh(interval=3000, key="slider")
+
+images = [
+    "streamlit/images/Perfume1.png",
+    "streamlit/images/perfume2.png",
+    "streamlit/images/perfume3.png"
+]
+
+captions = [
+    "Luxury Fragrances for Every Occasion",
+    "Smell Elegant, Live Elegant, Be Elegant",
+    "Discover Your Signature Scent"
+]
+
+index = count % len(images)
+
+st.image(
+    images[index],
+    caption=captions[index],
+    use_container_width=True
+)
 
 st.markdown("<div style='height:40px;'></div>", unsafe_allow_html=True)
 
