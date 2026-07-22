@@ -20,7 +20,7 @@ st.markdown("<div style='height:20px;'></div>", unsafe_allow_html=True)
 st.set_page_config(layout="wide")
 
 # Refresh every 3 seconds
-count = st_autorefresh(interval=3000, key="slider")
+count = st_autorefresh(interval=5000, key="slider")
 
 images = [
     "streamlit/images/Perfume1.png",
